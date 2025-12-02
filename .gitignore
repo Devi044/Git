@@ -1,4 +1,2 @@
-18aust.pem
-jjj.pem
-test-server.pem
+*.pem
 !noubeq.pem
